@@ -306,13 +306,13 @@
 <details>
   <summary><strong>Estadístiques setmanals</strong></summary>
 
-  <img src="assets/images/svg/wakatime.svg" alt="Estadístiques de WakaTime dels últims 7 dies: about 6 coding hours recorded over the last week, about 1 hours of coding per day, top languages Go 35%, Markdown 17%, YAML 13%, top editor Claude Code 67%" />
+  <img src="assets/images/svg/wakatime.svg" alt="Estadístiques de WakaTime dels últims 7 dies: about 12 coding hours recorded over the last week, about 3 hours of coding per day, top languages JavaScript 35%, Go 19%, Other 17%, top editor Copilot CLI 32%" />
 </details>  
 
 <details>
   <summary><strong>Estadístiques anuals</strong></summary>
 
-  <img src="assets/images/svg/wakatime-year.svg" alt="Estadístiques de WakaTime de l'últim any: about 872 coding hours recorded over the last year, about 3 hours of coding per day, top languages TypeScript 46%, Markdown 12%, Go 11%, top editor VS Code 48%" />
+  <img src="assets/images/svg/wakatime-year.svg" alt="Estadístiques de WakaTime de l'últim any: about 879 coding hours recorded over the last year, about 3 hours of coding per day, top languages TypeScript 46%, Markdown 12%, Go 11%, top editor VS Code 48%" />
 </details>
 
 <details>
