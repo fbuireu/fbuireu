@@ -235,11 +235,11 @@
 ## 👨🏻‍💻 Consulta mis estadísticas de GitHub
 ### Última actividad
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Ha empujado cambios en [fbuireu/fbuireu](https://github.com/fbuireu/fbuireu)<br>
+1. ⬆️ Ha empujado cambios en [fbuireu/github-star-tracker](https://github.com/fbuireu/github-star-tracker)<br>
 2. ⬆️ Ha empujado cambios en [fbuireu/forever-pto](https://github.com/fbuireu/forever-pto)<br>
-3. ⬆️ Ha empujado cambios en [fbuireu/fbuireu](https://github.com/fbuireu/fbuireu)<br>
-4. ⬆️ Ha empujado cambios en [fbuireu/forever-pto](https://github.com/fbuireu/forever-pto)<br>
-5. 💬 Ha comentado a [#462](https://github.com/fbuireu/forever-pto/pull/462#issuecomment-6899492882) en [fbuireu/forever-pto](https://github.com/fbuireu/forever-pto)<br>
+3. ⬆️ Ha empujado cambios en [fbuireu/forever-pto](https://github.com/fbuireu/forever-pto)<br>
+4. ⬆️ Ha empujado cambios en [fbuireu/contribKit](https://github.com/fbuireu/contribKit)<br>
+5. ⬆️ Ha empujado cambios en [fbuireu/fbuireu](https://github.com/fbuireu/fbuireu)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <details>
