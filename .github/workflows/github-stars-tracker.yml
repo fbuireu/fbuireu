@@ -21,7 +21,7 @@ jobs:
           persist-credentials: false
       - name: Track star changes
         id: tracker
-        uses: fbuireu/github-star-tracker@6e11c9f5c8179daca643491ca54d74b2e8dd605b # v1.28.10
+        uses: fbuireu/github-star-tracker@9ea89be907909469719028ed5919b27131988788 # v1.28.12
         with:
           github-token: ${{ secrets.PAT }}
           visibility: public
