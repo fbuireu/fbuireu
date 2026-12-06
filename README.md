@@ -1,39 +1,39 @@
 # Star Tracker Report
 
-**2026-11-29** | Total: **36 stars** | Change: **-3**
+**2026-12-06** | Total: **36 stars** | Change: **0**
 
-> Compared to snapshot from 2026-11-22
+> Compared to snapshot from 2026-11-29
 
 ## 📈 Star Trend
 
-![Star History](./charts/star-history.svg)
+![Star history from 2020-03-05 to 2026-12-06: 1 to 36 stars](./charts/star-history.svg)
 
 ### By Repository
 
-![Top Repositories](./charts/comparison.svg)
+![Stars per repository on 2026-12-06: github-star-tracker with 18 stars, biancafiore with 8 stars, contribKit with 5 stars, fbuireu with 5 stars, forever-pto with 0 stars](./charts/comparison.svg)
 
 <details>
 <summary>Individual Repository Charts</summary>
 
-#### fbuireu/github-star-tracker: 18 ★ (-1)
+#### fbuireu/github-star-tracker: 18 ★ (0)
 
-![fbuireu/github-star-tracker](./charts/fbuireu-github-star-tracker.svg)
+![Star history of fbuireu/github-star-tracker from 2026-04-13 to 2026-12-06: 1 to 18 stars](./charts/fbuireu-github-star-tracker.svg)
 
 #### fbuireu/biancafiore: 8 ★ (0)
 
-![fbuireu/biancafiore](./charts/fbuireu-biancafiore.svg)
+![Star history of fbuireu/biancafiore from 2020-03-05 to 2026-12-06: 1 to 8 stars](./charts/fbuireu-biancafiore.svg)
 
-#### fbuireu/contribKit: 5 ★ (-1)
+#### fbuireu/contribKit: 5 ★ (0)
 
-![fbuireu/contribKit](./charts/fbuireu-contribKit.svg)
+![Star history of fbuireu/contribKit from 2026-06-21 to 2026-12-06: 1 to 5 stars](./charts/fbuireu-contribKit.svg)
 
 #### fbuireu/fbuireu: 5 ★ (0)
 
-![fbuireu/fbuireu](./charts/fbuireu-fbuireu.svg)
+![Star history of fbuireu/fbuireu from 2021-09-22 to 2026-12-06: 1 to 5 stars](./charts/fbuireu-fbuireu.svg)
 
-#### fbuireu/forever-pto: 0 ★ (-1)
+#### fbuireu/forever-pto: 0 ★ (0)
 
-![fbuireu/forever-pto](./charts/fbuireu-forever-pto.svg)
+![Star history of fbuireu/forever-pto from 2026-02-13 to 2026-12-06: 0 to 0 stars](./charts/fbuireu-forever-pto.svg)
 
 </details>
 
@@ -41,17 +41,17 @@
 
 | Repositories | Stars | Change | Trend |
 |:-----------|------:|-------:|:-----:|
-| [fbuireu/github-star-tracker](https://github.com/fbuireu/github-star-tracker) | 18 | -1 | ⬇️ |
+| [fbuireu/github-star-tracker](https://github.com/fbuireu/github-star-tracker) | 18 | 0 | ➖ |
 | [fbuireu/biancafiore](https://github.com/fbuireu/biancafiore) | 8 | 0 | ➖ |
-| [fbuireu/contribKit](https://github.com/fbuireu/contribKit) | 5 | -1 | ⬇️ |
+| [fbuireu/contribKit](https://github.com/fbuireu/contribKit) | 5 | 0 | ➖ |
 | [fbuireu/fbuireu](https://github.com/fbuireu/fbuireu) | 5 | 0 | ➖ |
-| [fbuireu/forever-pto](https://github.com/fbuireu/forever-pto) | 0 | -1 | ⬇️ |
+| [fbuireu/forever-pto](https://github.com/fbuireu/forever-pto) | 0 | 0 | ➖ |
 
 ## Summary
 
 - **Stars gained:** 0
-- **Stars lost:** 3
-- **Net change:** -3
+- **Stars lost:** 0
+- **Net change:** 0
 
 ## 🔮 Growth Forecast
 
@@ -62,7 +62,7 @@
 | Linear Regression | 36 | 36 | 36 | 36 |
 | Weighted Moving Average | 36 | 36 | 36 | 37 |
 
-![Growth Forecast](./charts/forecast.svg)
+![Growth forecast from 2026-12-06 to 2027-01-03: 36 stars on 2026-12-06, projected to reach 36 by Linear Regression, 37 by Weighted Moving Average](./charts/forecast.svg)
 
 ### By Repository
 
@@ -74,9 +74,9 @@
 | Method | Week 1 | Week 2 | Week 3 | Week 4 |
 |:---|---:|---:|---:|---:|
 | Linear Regression | 19 | 19 | 20 | 21 |
-| Weighted Moving Average | 19 | 19 | 20 | 21 |
+| Weighted Moving Average | 19 | 19 | 20 | 20 |
 
-![fbuireu/github-star-tracker](./charts/forecast-fbuireu-github-star-tracker.svg)
+![Growth forecast of fbuireu/github-star-tracker from 2026-12-06 to 2027-01-03: 18 stars on 2026-12-06, projected to reach 21 by Linear Regression, 20 by Weighted Moving Average](./charts/forecast-fbuireu-github-star-tracker.svg)
 
 </details>
 
@@ -90,7 +90,7 @@
 | Linear Regression | 8 | 8 | 8 | 8 |
 | Weighted Moving Average | 8 | 8 | 8 | 8 |
 
-![fbuireu/biancafiore](./charts/forecast-fbuireu-biancafiore.svg)
+![Growth forecast of fbuireu/biancafiore from 2026-12-06 to 2027-01-03: 8 stars on 2026-12-06, projected to reach 8 by Linear Regression, 8 by Weighted Moving Average](./charts/forecast-fbuireu-biancafiore.svg)
 
 </details>
 
@@ -104,7 +104,7 @@
 | Linear Regression | 5 | 5 | 6 | 6 |
 | Weighted Moving Average | 5 | 5 | 5 | 6 |
 
-![fbuireu/contribKit](./charts/forecast-fbuireu-contribKit.svg)
+![Growth forecast of fbuireu/contribKit from 2026-12-06 to 2027-01-03: 5 stars on 2026-12-06, projected to reach 6 by Linear Regression, 6 by Weighted Moving Average](./charts/forecast-fbuireu-contribKit.svg)
 
 </details>
 
@@ -118,7 +118,7 @@
 | Linear Regression | 5 | 5 | 5 | 5 |
 | Weighted Moving Average | 5 | 5 | 5 | 5 |
 
-![fbuireu/fbuireu](./charts/forecast-fbuireu-fbuireu.svg)
+![Growth forecast of fbuireu/fbuireu from 2026-12-06 to 2027-01-03: 5 stars on 2026-12-06, projected to reach 5 by Linear Regression, 5 by Weighted Moving Average](./charts/forecast-fbuireu-fbuireu.svg)
 
 </details>
 
@@ -135,7 +135,7 @@
 </details>
 
 ---
-*Generated by [GitHub Star Tracker](https://github.com/fbuireu/github-star-tracker) on 2026-11-29T05:26:00.421Z*
+*Generated by [GitHub Star Tracker](https://github.com/fbuireu/github-star-tracker) on 2026-12-06T05:38:52.835Z*
 <div align="center">
 
 *Made with 🤘 by [Ferran Buireu](https://github.com/fbuireu)*
