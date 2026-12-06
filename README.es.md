@@ -281,23 +281,23 @@
          alt="gatsby-plugin-s3" />
   </a>
   <img src="assets/images/svg/github-contributions.svg"
-       alt="Gráfico de contribuciones a GitHub de Ferran Buireu: 16.12k contributions on GitHub, 9 public repositories, joined GitHub 11 years ago" />
+       alt="Gráfico de contribuciones a GitHub de Ferran Buireu: 16.14k contributions on GitHub, 9 public repositories, joined GitHub 11 years ago" />
   <img src="assets/images/svg/github-streak.svg"
-       alt="La racha de Ferran Buireu en GitHub: 16,124 total contributions since Sep 22, 2015, current streak 1 day, longest streak 353 days (Jan 7, 2025 - Dec 25, 2025)" />
+       alt="La racha de Ferran Buireu en GitHub: 16,139 total contributions since Sep 22, 2015, current streak 1 day, longest streak 353 days (Jan 7, 2025 - Dec 25, 2025)" />
 </details>    
 
 <details>
   <summary><strong>Lenguajes y estadísticas</strong></summary>
   <img src="assets/images/svg/github-stats.svg"
-       alt="Estadísticas de Ferran Buireu en GitHub: rank A, 55 stars earned, 4956 commits in the last year, 724 pull requests, 42 issues, contributed to 1 repository in the last year" />
+       alt="Estadísticas de Ferran Buireu en GitHub: rank A, 55 stars earned, 4925 commits in the last year, 727 pull requests, 42 issues, contributed to 1 repository in the last year" />
   <img src="assets/images/svg/github-languages.svg"
-       alt="Mejores lenguajes de GitHub de Ferran Buireu: TypeScript 75.51%, Dart 9.71%, MDX 8.84%, CSS 3.16%, Astro 2.79%" />
+       alt="Mejores lenguajes de GitHub de Ferran Buireu: TypeScript 75.53%, Dart 9.70%, MDX 8.84%, CSS 3.16%, Astro 2.78%" />
 </details>
 
 <details>
   <summary><strong>Trofeos</strong></summary>
   <img src="assets/images/svg/trophies.svg"
-       alt="Los trofeos de Ferran Buireu: LongTimeUser 11, Commits 5.0k, Reviews 573, PullRequest 724, Experience 40, Stars 55, Followers 62, Issues 42, Repositories 26" />
+       alt="Los trofeos de Ferran Buireu: LongTimeUser 11, Commits 5.0k, Reviews 573, PullRequest 727, Experience 40, Stars 55, Followers 63, Issues 42, Repositories 26" />
 </details>    
 
 -------
@@ -318,7 +318,7 @@
 <details>
   <summary><strong>Lenguajes</strong></summary>
   <img src="assets/images/svg/wakatime-languages.svg"
-       alt="Lenguajes en Wakatime: TypeScript 2,278 hrs, Other 505 hrs, Dart 494 hrs, JavaScript 390 hrs, Go 188 hrs" />
+       alt="Lenguajes en Wakatime: TypeScript 2,280 hrs, Other 507 hrs, Dart 494 hrs, JavaScript 390 hrs, Go 188 hrs" />
 </details>   
 
 -------
