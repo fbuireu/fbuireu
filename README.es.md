@@ -235,11 +235,11 @@
 ## 👨🏻‍💻 Consulta mis estadísticas de GitHub
 ### Última actividad
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Ha empujado cambios en [fbuireu/fbuireu](https://github.com/fbuireu/fbuireu)<br>
-2. ⬆️ Ha empujado cambios en [fbuireu/biancafiore](https://github.com/fbuireu/biancafiore)<br>
-3. ⬆️ Ha empujado cambios en [fbuireu/biancafiore](https://github.com/fbuireu/biancafiore)<br>
-4. ⬆️ Ha empujado cambios en [fbuireu/fbuireu](https://github.com/fbuireu/fbuireu)<br>
-5. ⬆️ Ha empujado cambios en [fbuireu/biancafiore](https://github.com/fbuireu/biancafiore)<br>
+1. 💬 Ha comentado a [#475](https://github.com/fbuireu/forever-pto/pull/475#issuecomment-7524938518) en [fbuireu/forever-pto](https://github.com/fbuireu/forever-pto)<br>
+2. 💬 Ha comentado a [#472](https://github.com/fbuireu/forever-pto/pull/472#issuecomment-7524936942) en [fbuireu/forever-pto](https://github.com/fbuireu/forever-pto)<br>
+3. ✌️ Ha publicado [web-v1.18.3](https://github.com/fbuireu/forever-pto/releases/tag/web-v1.18.3) en [fbuireu/forever-pto](https://github.com/fbuireu/forever-pto)<br>
+4. ⬆️ Ha empujado cambios en [fbuireu/contribKit](https://github.com/fbuireu/contribKit)<br>
+5. ⬆️ Ha empujado cambios en [fbuireu/contribKit](https://github.com/fbuireu/contribKit)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <details>
