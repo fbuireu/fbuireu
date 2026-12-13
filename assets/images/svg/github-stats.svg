@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Ferran Buireu&#39;s GitHub Stats, Rank: A</title>
-        <desc id="descId">Total Stars Earned: 55, Total Commits  (last year) : 4936, Total PRs: 732, Total Issues: 42, Contributed to (last year): 1</desc>
+        <desc id="descId">Total Stars Earned: 57, Total Commits  (last year) : 4891, Total PRs: 742, Total Issues: 42, Contributed to (last year): 1</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 49.30102654396398;
+        stroke-dashoffset: 48.555046277704776;
       }
     }
   
@@ -169,7 +169,7 @@
         x="224.01"
         y="12.5"
         data-testid="stars"
-      >55</text>
+      >57</text>
     </g>
   </g><g transform="translate(0, 25)">
     <g class="stagger" style="animation-delay: 600ms" transform="translate(25, 0)">
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >732</text>
+      >742</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
