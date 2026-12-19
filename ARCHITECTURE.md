@@ -28,7 +28,7 @@ flowchart LR
     subgraph edition["every Edition"]
         authored["heading, Language Table, about,<br/>links, article lists, CV, license"]
         activity["Latest Activity"]
-        embeds["music, Stack Overflow,<br/>badges, Debug"]
+        embeds["music, Stack Overflow,<br/>badges, certifications, Debug"]
         waka["WakaTime weekly stats"]
         snake["Qwerty, the snake"]
         metrics["detailed charts"]
@@ -47,6 +47,7 @@ the same order:
 | Language Table | Authored Region | Written by hand in every Edition; the flags are under [`assets/images/png/flags/`](./assets/images/png/flags) |
 | The *working on*, *learning*, *ask me about* lines | Authored Region | Written by hand |
 | *Download my Resume* | Authored Region | [`assets/pdf/Ferran-Buireu-CV.pdf`](./assets/pdf/Ferran-Buireu-CV.pdf), committed by hand; nothing here regenerates it |
+| *Certifications* | Authored Region of Embeds | Links written by hand to each credential's Credly verification page, each drawn as its badge image from `images.credly.com` |
 | *How to reach me* | Authored Region of Embeds | Links written by hand, each drawn as an `img.shields.io` badge |
 | *dev delusions*: Medium and Hashnode | Authored Region | Article lists kept by hand |
 | *dev delusions*: Stack Overflow | Embed | `github-readme-stackoverflow.vercel.app` |

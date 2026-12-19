@@ -65,6 +65,11 @@
     </tr>
 </table>
 
+## 🏅 Certificazioni
+<a href="https://www.credly.com/badges/307aa0c7-663d-435f-afe9-e03c30394943" target="_blank" title="AWS Certified Solutions Architect – Associate, verificata su Credly">
+  <img src="https://images.credly.com/images/0e284c3f-5164-4b21-8660-0d84737941bc/image.png" width="120" alt="AWS Certified Solutions Architect – Associate" />
+</a>
+
 ## 📨 Come contattarmi
 ### Informazioni personali
 <a href="https://ferranbuireu.dev" target="_blank" title="Web personale">
