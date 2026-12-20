@@ -286,15 +286,15 @@
          alt="gatsby-plugin-s3" />
   </a>
   <img src="assets/images/svg/github-contributions.svg"
-       alt="Gráfico de contribuciones a GitHub de Ferran Buireu: 16.18k contributions on GitHub, 9 public repositories, joined GitHub 11 years ago" />
+       alt="Gráfico de contribuciones a GitHub de Ferran Buireu: 16.20k contributions on GitHub, 9 public repositories, joined GitHub 11 years ago" />
   <img src="assets/images/svg/github-streak.svg"
-       alt="La racha de Ferran Buireu en GitHub: 16,175 total contributions since Sep 22, 2015, current streak 1 day, longest streak 353 days (Jan 7, 2025 - Dec 25, 2025)" />
+       alt="La racha de Ferran Buireu en GitHub: 16,201 total contributions since Sep 22, 2015, current streak 3 days (Dec 18 - Dec 20), longest streak 353 days (Jan 7, 2025 - Dec 25, 2025)" />
 </details>    
 
 <details>
   <summary><strong>Lenguajes y estadísticas</strong></summary>
   <img src="assets/images/svg/github-stats.svg"
-       alt="Estadísticas de Ferran Buireu en GitHub: rank A, 57 stars earned, 4891 commits in the last year, 742 pull requests, 42 issues, contributed to 1 repository in the last year" />
+       alt="Estadísticas de Ferran Buireu en GitHub: rank A, 57 stars earned, 4834 commits in the last year, 750 pull requests, 42 issues, contributed to 1 repository in the last year" />
   <img src="assets/images/svg/github-languages.svg"
        alt="Mejores lenguajes de GitHub de Ferran Buireu: TypeScript 75.53%, Dart 9.70%, MDX 8.84%, CSS 3.16%, Astro 2.78%" />
 </details>
@@ -302,7 +302,7 @@
 <details>
   <summary><strong>Trofeos</strong></summary>
   <img src="assets/images/svg/trophies.svg"
-       alt="Los trofeos de Ferran Buireu: LongTimeUser 11, Commits 4.9k, Reviews 573, PullRequest 742, Experience 40, Stars 57, Followers 63, Issues 42, Repositories 26" />
+       alt="Los trofeos de Ferran Buireu: LongTimeUser 11, Commits 4.9k, Reviews 573, PullRequest 750, Experience 41, Stars 57, Followers 60, Issues 42, Repositories 26" />
 </details>    
 
 -------
