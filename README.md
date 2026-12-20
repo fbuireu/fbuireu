@@ -315,13 +315,13 @@ flipping tortillas. I know I can do it. My girlfriend disagrees.
 <details>
   <summary><strong>Weekly stats</strong></summary>
 
-  <img src="assets/images/svg/wakatime.svg" alt="WakaTime stats for the last 7 days: about 3 coding hours recorded over the last week, about 1 hours of coding per day, top languages Other 47%, JSON 17%, Markdown 14%, top editor Copilot CLI 61%" />
+  <img src="assets/images/svg/wakatime.svg" alt="WakaTime stats for the last 7 days: about 1 coding hours recorded over the last week, about 1 hours of coding per day, top languages Other 65%, YAML 35%, top editor Copilot CLI 56%" />
 </details>  
 
 <details>
   <summary><strong>Yearly stats</strong></summary>
 
-  <img src="assets/images/svg/wakatime-year.svg" alt="WakaTime stats for the last year: about 872 coding hours recorded over the last year, about 3 hours of coding per day, top languages TypeScript 46%, Markdown 12%, Go 10%, top editor VS Code 47%" />
+  <img src="assets/images/svg/wakatime-year.svg" alt="WakaTime stats for the last year: about 861 coding hours recorded over the last year, about 3 hours of coding per day, top languages TypeScript 46%, Markdown 12%, Go 9%, top editor VS Code 47%" />
 </details>
 
 <details>
