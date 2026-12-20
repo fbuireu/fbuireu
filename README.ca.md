@@ -240,10 +240,10 @@
 ## 👨🏻‍💻 Consulta les meves estadístiques de GitHub
 ### Última activitat
 <!--RECENT_ACTIVITY:start-->
-1. 💬 Ha comentat a [#475](https://github.com/fbuireu/forever-pto/pull/475#issuecomment-7524938518) a [fbuireu/forever-pto](https://github.com/fbuireu/forever-pto)<br>
-2. 💬 Ha comentat a [#472](https://github.com/fbuireu/forever-pto/pull/472#issuecomment-7524936942) a [fbuireu/forever-pto](https://github.com/fbuireu/forever-pto)<br>
-3. ✌️ Ha publicat [web-v1.18.3](https://github.com/fbuireu/forever-pto/releases/tag/web-v1.18.3) a [fbuireu/forever-pto](https://github.com/fbuireu/forever-pto)<br>
-4. ⬆️ Ha empès canvis a [fbuireu/contribKit](https://github.com/fbuireu/contribKit)<br>
+1. 💪 Ha obert una PR [#5](undefined) a [fbuireu/curriculum-vitae](https://github.com/fbuireu/curriculum-vitae)<br>
+2. ⬆️ Ha empès canvis a [fbuireu/forever-pto](https://github.com/fbuireu/forever-pto)<br>
+3. 💪 Ha obert una PR [#4](undefined) a [fbuireu/curriculum-vitae](https://github.com/fbuireu/curriculum-vitae)<br>
+4. 💪 Ha obert una PR [#3](undefined) a [fbuireu/curriculum-vitae](https://github.com/fbuireu/curriculum-vitae)<br>
 5. ⬆️ Ha empès canvis a [fbuireu/contribKit](https://github.com/fbuireu/contribKit)<br>
 <!--RECENT_ACTIVITY:end-->
 
