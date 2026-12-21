@@ -427,7 +427,7 @@ Adding a language, say `xx`, is this fixed set of edits, none of them optional:
 5. Add a *Run recent activity (XX)* step to [`github-activity.yml`](./.github/workflows/github-activity.yml),
    the same pinned action pointed at that config. Without it the Edition's activity list never changes, and
    nothing fails to say so.
-6. Add it to the *Surfaces* table in [AGENTS.md](./AGENTS.md) and to the table above.
+6. Add it to the table above.
 7. Add it to `EDITIONS` in [`card-alt.js`](./.github/scripts/card-alt.js); without it the Edition's cards keep last week's figures in their `alt`, and nothing fails to say so.
 
 ## 4. Automation and checks
@@ -472,7 +472,7 @@ squash auto-merge on every Update Type its config lets through, so it needs no c
 no approval. Dependabot opens no pull requests here: its security updates are off in the repository settings and
 it has no `dependabot.yml`, so only its alerts stay on, and Renovate reads them, with the OSV database, to open the
 vulnerability updates. With no Dependabot pull request to run a workflow on, `PAT` is an Actions secret only; the
-token table in [AGENTS.md](./AGENTS.md#secrets-and-variables) says where every secret lives.
+token table in [AGENTS.md](./AGENTS.md#secrets) says where every secret lives.
 
 ### The create-auto-merge-pr action
 

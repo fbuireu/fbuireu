@@ -20,8 +20,8 @@ No rule below restates these, and a diff that breaks one fails CI:
 
 - **hard**: A change carries everything the maintenance contract in [AGENTS.md](./AGENTS.md) asks of it, in
   the same commit, and keeps every guardrail that guide states: every Edition for a change to an Authored
-  Region, no hand edit inside a Generated Region, the *Surfaces* table for a new marker, the *Refreshes* table
-  for a new schedule. A follow-up commit is a promise, not a fix.
+  Region, no hand edit inside a Generated Region, the *Surfaces* table for a new marker, the workflow's flow in
+  [ARCHITECTURE.md](./ARCHITECTURE.md) §2 for a new schedule. A follow-up commit is a promise, not a fix.
 
 ## Workflows and the composite action
 
