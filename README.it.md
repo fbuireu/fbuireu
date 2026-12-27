@@ -311,13 +311,13 @@
 <details>
   <summary><strong>Statistiche settimanali</strong></summary>
 
-  <img src="assets/images/svg/wakatime.svg" alt="Statistiche WakaTime degli ultimi 7 giorni: about 1 coding hours recorded over the last week, about 1 hours of coding per day, top languages Other 65%, YAML 35%, top editor Copilot CLI 56%" />
+  <img src="assets/images/svg/wakatime.svg" alt="Statistiche WakaTime degli ultimi 7 giorni: about 1 coding hours recorded over the last week, about 1 hours of coding per day, top languages Markdown 100%, top editor Copilot 81%" />
 </details>  
 
 <details>
   <summary><strong>Statistiche annuali</strong></summary>
 
-  <img src="assets/images/svg/wakatime-year.svg" alt="Statistiche WakaTime dell'ultimo anno: about 861 coding hours recorded over the last year, about 3 hours of coding per day, top languages TypeScript 46%, Markdown 12%, Go 9%, top editor VS Code 47%" />
+  <img src="assets/images/svg/wakatime-year.svg" alt="Statistiche WakaTime dell'ultimo anno: about 841 coding hours recorded over the last year, about 3 hours of coding per day, top languages TypeScript 46%, Markdown 13%, Go 9%, top editor Claude Code 47%" />
 </details>
 
 <details>
