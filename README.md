@@ -244,11 +244,11 @@ flipping tortillas. I know I can do it. My girlfriend disagrees.
 ## 👨🏻‍💻 Check out my GitHub stats
 ### Latest Activity
 <!--RECENT_ACTIVITY:start-->
-1. 💪 Opened PR [#5](undefined) in [fbuireu/curriculum-vitae](https://github.com/fbuireu/curriculum-vitae)<br>
-2. ⬆️ Pushed commits to [fbuireu/forever-pto](https://github.com/fbuireu/forever-pto)<br>
-3. 💪 Opened PR [#4](undefined) in [fbuireu/curriculum-vitae](https://github.com/fbuireu/curriculum-vitae)<br>
-4. 💪 Opened PR [#3](undefined) in [fbuireu/curriculum-vitae](https://github.com/fbuireu/curriculum-vitae)<br>
-5. ⬆️ Pushed commits to [fbuireu/contribKit](https://github.com/fbuireu/contribKit)<br>
+1. ⬆️ Pushed commits to [fbuireu/fbuireu](https://github.com/fbuireu/fbuireu)<br>
+2. ⬆️ Pushed commits to [fbuireu/fbuireu](https://github.com/fbuireu/fbuireu)<br>
+3. ⬆️ Pushed commits to [fbuireu/curriculum-vitae](https://github.com/fbuireu/curriculum-vitae)<br>
+4. ⬆️ Pushed commits to [fbuireu/curriculum-vitae](https://github.com/fbuireu/curriculum-vitae)<br>
+5. ⬆️ Pushed commits to [fbuireu/fbuireu](https://github.com/fbuireu/fbuireu)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <details>
