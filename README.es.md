@@ -240,11 +240,11 @@
 ## 👨🏻‍💻 Consulta mis estadísticas de GitHub
 ### Última actividad
 <!--RECENT_ACTIVITY:start-->
-1. 💪 Ha abierto una PR [#5](undefined) en [fbuireu/curriculum-vitae](https://github.com/fbuireu/curriculum-vitae)<br>
-2. ⬆️ Ha empujado cambios en [fbuireu/forever-pto](https://github.com/fbuireu/forever-pto)<br>
-3. 💪 Ha abierto una PR [#4](undefined) en [fbuireu/curriculum-vitae](https://github.com/fbuireu/curriculum-vitae)<br>
-4. 💪 Ha abierto una PR [#3](undefined) en [fbuireu/curriculum-vitae](https://github.com/fbuireu/curriculum-vitae)<br>
-5. ⬆️ Ha empujado cambios en [fbuireu/contribKit](https://github.com/fbuireu/contribKit)<br>
+1. ⬆️ Ha empujado cambios en [fbuireu/fbuireu](https://github.com/fbuireu/fbuireu)<br>
+2. ⬆️ Ha empujado cambios en [fbuireu/fbuireu](https://github.com/fbuireu/fbuireu)<br>
+3. ⬆️ Ha empujado cambios en [fbuireu/curriculum-vitae](https://github.com/fbuireu/curriculum-vitae)<br>
+4. ⬆️ Ha empujado cambios en [fbuireu/curriculum-vitae](https://github.com/fbuireu/curriculum-vitae)<br>
+5. ⬆️ Ha empujado cambios en [fbuireu/fbuireu](https://github.com/fbuireu/fbuireu)<br>
 <!--RECENT_ACTIVITY:end-->
 
 <details>
