@@ -290,23 +290,23 @@ flipping tortillas. I know I can do it. My girlfriend disagrees.
          alt="gatsby-plugin-s3" />
   </a>
   <img src="assets/images/svg/github-contributions.svg"
-       alt="Ferran Buireu's GitHub Contribution Graph: 16.20k contributions on GitHub, 9 public repositories, joined GitHub 11 years ago" />
+       alt="Ferran Buireu's GitHub Contribution Graph: 16.22k contributions on GitHub, 9 public repositories, joined GitHub 11 years ago" />
   <img src="assets/images/svg/github-streak.svg"
-       alt="Ferran Buireu's GitHub Streak: 16,201 total contributions since Sep 22, 2015, current streak 3 days (Dec 18 - Dec 20), longest streak 353 days (Jan 7, 2025 - Dec 25, 2025)" />
+       alt="Ferran Buireu's GitHub Streak: 16,224 total contributions since Sep 22, 2015, current streak 1 day, longest streak 353 days (Jan 7, 2025 - Dec 25, 2025)" />
 </details>    
 
 <details>
   <summary><strong>Languages & Stats</strong></summary>
   <img src="assets/images/svg/github-stats.svg"
-       alt="Ferran Buireu's GitHub stats: rank A, 57 stars earned, 4834 commits in the last year, 750 pull requests, 42 issues, contributed to 1 repository in the last year" />
+       alt="Ferran Buireu's GitHub stats: rank A, 58 stars earned, 4774 commits in the last year, 753 pull requests, 42 issues, contributed to 0 repositories in the last year" />
   <img src="assets/images/svg/github-languages.svg"
-       alt="Ferran Buireu's Top GitHub Languages: TypeScript 75.53%, Dart 9.70%, MDX 8.84%, CSS 3.16%, Astro 2.78%" />
+       alt="Ferran Buireu's Top GitHub Languages: TypeScript 75.53%, Dart 9.70%, MDX 8.83%, CSS 3.16%, Astro 2.78%" />
 </details>
 
 <details>
   <summary><strong>Trophies</strong></summary>
   <img src="assets/images/svg/trophies.svg"
-       alt="Ferran Buireu's Trophies: LongTimeUser 11, Commits 4.9k, Reviews 573, PullRequest 750, Experience 41, Stars 57, Followers 60, Issues 42, Repositories 26" />
+       alt="Ferran Buireu's Trophies: LongTimeUser 11, Commits 4.8k, Reviews 573, PullRequest 753, Experience 41, Stars 58, Followers 59, Issues 42, Repositories 26" />
 </details>    
 
 -------
