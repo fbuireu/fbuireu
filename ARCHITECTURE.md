@@ -467,7 +467,7 @@ flowchart TD
     owner --> main
 ```
 
-Renovate opens the version updates on Mondays, before 6am UTC, and vulnerability updates at any time, and arms GitHub's
+Renovate opens the version updates on Mondays, before 4am UTC, and vulnerability updates at any time, and arms GitHub's
 squash auto-merge on every Update Type its config lets through, so it needs no credential: the ruleset asks for
 no approval. Dependabot opens no pull requests here: its security updates are off in the repository settings and
 it has no `dependabot.yml`, so only its alerts stay on, and Renovate reads them, with the OSV database, to open the
